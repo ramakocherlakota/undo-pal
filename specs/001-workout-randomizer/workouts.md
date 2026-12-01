@@ -20,6 +20,7 @@ Biceps curls in single leg stance
 Biceps kiss
 Chest press
 Curl to overhead press
+Deltoid raise
 Dumbbell press outs
 Floor Press
 Front/lateral shoulder raise
@@ -71,6 +72,7 @@ Hands and knees fire hydrant with band
 Monster walk with band
 Penguin waddle with band
 side stepping with band
+Shrimp squat
 Single leg calf raise
 Single leg deadlift
 Single leg deadlift rear foot against box
@@ -123,6 +125,7 @@ Kettlebell swing
 Knee to elbow crunch
 Lateral bends with weight
 Lateral lunge
+Lateral lunge to step
 Lateral lunge with reach to foot
 Lateral step out lunges
 Lateral tap down off stair
@@ -166,6 +169,7 @@ Squat
 Squat to side step
 Standing russian twist
 Standing weight hold in arm
+Straight leg sit up
 Stuck turtle knees up
 Sumo wide stance deadlift
 Superman
